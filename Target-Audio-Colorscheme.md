@@ -1,0 +1,8 @@
+The Volume Mixer in OBS traditionally uses a "stoplight" style color scheme to indicate how near audio may be to "clipping" at a given point, with yellow indicating "caution", and therefor red a "warning". **However**, _this inadvertently misguides newcomers to the software_ by leading them to believe _audio within the green portions is perfectly audible._
+
+**This is not the case**, as audio should **optimally hover below -10dB but above -20dB to be clearly audible.** _Audio below -20dB may **fall quieter than system audio** and audio below -40dB **may not be audible at all in some use cases**._
+****
+To correct this, **mintChip uses what I call a _"Target Audio Colorscheme"_**, a system of colors designed to better indicate where a user should "target" their audio volume, respectively:
+- **Blue**: "Nominal" audio — Audio within this range is safe from clipping, but may be quiet, or inaudible, depending on the situation. Try to target background effects within this range, and make sure any critical audio is at the higher end.<br/><br/>
+- **Green**: "Target" audio — Audio within this range is nearing the clipping area, but will be clearly audible and discernible compared to audio within the nominal range. Try to target spoken audio within this range.<br/><br/>
+- **Red**: "Overflow" — Audio within this range is at severe risk of clipping, and may sound loud to the viewer compared to other ranges. Try to limit audio to no higher than half-way within this range (-5dB). 
