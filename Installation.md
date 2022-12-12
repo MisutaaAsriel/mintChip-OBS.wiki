@@ -2,8 +2,8 @@
 or obtain both **`mintChip.qss`** and the **`Mintchip`** folder (with its contents) respectively, and place them somewhere.
 <br/><br/>
 ### 2. In a separate window, open the OBS theme directory for you operating system:
-  - **Windows**: Navigate to "`%APPDATA%\obs-studio\themes\`" (You can do this by using `Win + R`)
-  - **macOS**: Navigate to "`~/Library/Application Support/obs-studio/themes/`" (You can do this in Finder with `CMD + Shift + G`)
+  - **Windows**: Navigate to "`%APPDATA%\obs-studio\themes\`"<br/>(You can do this by using `Win + R`)<br/>
+  - **macOS**: Navigate to "`~/Library/Application Support/obs-studio/themes/`"<br/>(You can do this in Finder with `CMD + Shift + G`)
 <br/><br/>
 ### 3. Copy both **`mintChip.qss`** and the folder **`Mintchip`** from step 1. into the theme directory from step 2.
 At this point you should have...
