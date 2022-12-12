@@ -1,4 +1,4 @@
-### 1. To begin installing mintChip, first download & extract the theme pack from [Releases →](releases),
+### 1. To begin installing mintChip, first download & extract the theme pack from [Releases →](../releases),
 or obtain both **`mintChip.qss`** and the **`Mintchip`** folder (with its contents) respectively, and place them somewhere.
 <br/><br/>
 ### 2. In a separate window, open the OBS theme directory for you operating system:
