@@ -8,9 +8,9 @@ mintChip is a ~~Streamlabs~~ inspired OBS theme, designed with space in mind. Th
 ## mintChip's Core Features Include:
 - Spacious widgets, for ease of access and visibility
 - Large, rounded, controls for easy interaction
-- [**Target Audio Colorscheme →**]()
+- [**Target Audio Colorscheme →**](../Target-Audio-Colorscheme)
 - High-Contrast elements, for ease of access
 - **Mac & PC Compatible!**
 - A mint-like accented colorscheme.
 <br/><br/><br/>
-### [For detailed installation instructions, please visit the following page →]()
+### [For detailed installation instructions, please visit the following page →](../Installation)
