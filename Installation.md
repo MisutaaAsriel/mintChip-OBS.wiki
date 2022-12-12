@@ -1,9 +1,10 @@
-### 1. To begin installing mintChip, first download and extract the theme package from the [Releases →](/releases), or obtain both **`mintChip.qss`** and the **`Mintchip`** folder (and its contents) respectively, and place them somewhere.
-&nbsp;
+### 1. To begin installing mintChip, first download & extract the theme pack from [Releases →](/releases),
+or obtain both **`mintChip.qss`** and the **`Mintchip`** folder (with its contents) respectively, and place them somewhere.
+<br/><br/>
 ### 2. In a separate window, open the OBS theme directory for you operating system:
   - **Windows**: Navigate to "`%APPDATA%\obs-studio\themes\`" (You can do this by using `Win + R`)
   - **macOS**: Navigate to "`~/Library/Application Support/obs-studio/themes/`" (You can do this in Finder with `CMD + Shift + G`)
-<br/><br/><br/>
+<br/><br/>
 ### 3. Copy both **`mintChip.qss`** and the folder **`Mintchip`** from step 1. into the theme directory from step 2.
 At this point you should have...
 #### Windows
@@ -15,11 +16,9 @@ At this point you should have...
 - `~/Library/Application Support/obs-studio/themes/`
   - `Mintchip` - Folder
   - `mintChip.qss` - File
-<br/>
-
+<br/><br/>
 ### 4. Open OBS settings and set your current theme to the newly installed theme (`mintChip`).
 &nbsp;
 ### 5. Enjoy
-<br/>
-
+<br/><br/>
 #### *For More Information, visit [https://obsproject.com/wiki/Custom-Themes](https://obsproject.com/wiki/Custom-Themes)*
